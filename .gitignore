@@ -19,7 +19,6 @@ env/
 staticfiles/
 
 # Media (optional - keep ignored if images are stored separately)
-media/
 
 # IDE
 .vscode/
