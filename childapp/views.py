@@ -420,4 +420,8 @@ def testimonials(request):
     return render(request, 'testimonials.html', {'page_obj': page_obj})
 
 
+def comics(request):
+    return render(request, 'comics.html')
+
+
 
