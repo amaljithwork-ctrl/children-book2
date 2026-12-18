@@ -15,7 +15,7 @@
         <h3 class="blog-card-title">
             <a href="{{ post.get_absolute_url }}" class="blog-link stretched-link">{{ post.title }}</a>
         </h3>
-        <p class="blog-card-description">{{ post.card_excerpt }}</p>
+        <p class="blog-card-description">{{ post.card_excerpt|truncatewords:20 }}</p>
     </div>
 
     <div class="card-footer bg-transparent border-0 p-3">
