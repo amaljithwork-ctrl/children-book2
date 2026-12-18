@@ -690,7 +690,7 @@ body.has-custom-cursor .cursor-ring {
     color: #101828;
     letter-spacing: -0.02em;
     text-align: center;
-    max-width: 36rem;
+    max-width: 40rem;
 }
 
 .section-bg-image {
@@ -707,7 +707,7 @@ body.has-custom-cursor .cursor-ring {
 
 .section-bg-image-2 {
     width: 100%;
-    min-height: 550px;
+    min-height: 660px;
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -903,6 +903,22 @@ body.has-custom-cursor .cursor-ring {
     text-align: center;
 }
 
+.img-fluid.award-badge-img {
+    max-width: 180px;
+}
+
+.img-fluid.award-bear-img {
+    max-width: 460px;
+}
+
+@media (max-width: 991px) {
+    .img-fluid.award-badge-img {
+        max-width: 120px;
+    }
+    .img-fluid.award-bear-img {
+        max-width: 220px;
+    }
+}
 
 /* ==========================================================
    TESTIMONIALS
@@ -1605,7 +1621,7 @@ body.has-custom-cursor .cursor-ring {
 ========================================================== */
 
 .footer-section {
-    background: #0F110E;
+    background: #0E2637;
     color: #fff;
     padding: 6.625rem 0 2rem;
 }
@@ -1749,7 +1765,7 @@ body.has-custom-cursor .cursor-ring {
 ========================================================== */
 
 .about-section {
-    background: #0F110E;
+    background: #0E2637;
     color: #fff;
     padding: 5rem 0;
 }
@@ -1765,7 +1781,7 @@ body.has-custom-cursor .cursor-ring {
 
 .about-card,
 .about-stat {
-    background: #1C1D20;
+    background: #143248; /* slightly lighter */
     border-radius: 8px;
     padding: 1.5rem;
     transition: transform 0.3s ease, background 0.3s ease;
@@ -1774,7 +1790,7 @@ body.has-custom-cursor .cursor-ring {
 .about-card:hover,
 .about-stat:hover {
     transform: translateY(-4px);
-    background: #222327;
+    background: #1A3E59;
 }
 
 .about-card-title {
