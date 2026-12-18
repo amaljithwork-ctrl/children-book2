@@ -18,7 +18,7 @@
                 <h3 class="blog-title">
                     <a href="{{ post.get_absolute_url }}" class="blog-link">{{ post.title }}</a>
                 </h3>
-                <p class="blog-description">{{ post.card_excerpt }}</p>
+                <p class="blog-description">{{ post.card_excerpt |truncatewords:50 }}</p>
                 <div class="blog-footer">
                     <div class="blog-meta">
                         <span class="blog-date">
